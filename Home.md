@@ -4,7 +4,7 @@ This wiki contains help on creating mysteries for the Detectives Guild.  If a fe
 
 ## Mysteries Overview
 
-A mystery is our term for an interactive story that consists of multiple scenes.  After each scene the Detective (the person playing through the story) makes a choice or answers a question.  That choice or question determines what happens next in the mystery.  You can think of a mystery as a souped-up choose your own adventure type of story.  
+A mystery is our term for an interactive story that consists of multiple scenes that leads to at least one ending.  After each scene the Detective (the person playing through the story) makes a choice or answers a question.  That choice or question determines what happens next in the mystery.  You can think of a mystery as a souped-up choose your own adventure type of story.  
 
 ## What kinds of mysteries can I write?
 
