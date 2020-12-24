@@ -1,5 +1,3 @@
-# Scene Types
-
 A scene can be a Text scene, a Multiple Choice scene, or a Final scene.
 
 ## Text Scenes
