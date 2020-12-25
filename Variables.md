@@ -1,4 +1,4 @@
-Without variables, each answer in a scene can have a single destination.  With variables, the mystery can be customized in many ways.  
+Variables are an optional tool.  With variables, the mystery can be customized in many ways.  
 
 ## Declaring Variables
 
@@ -18,11 +18,11 @@ Variables can be used in the following ways:
 
 2) A variable can be set as a result of a destination being selected.  For more info, see the [Destinations]() page.
 
-3) A variable can be used to decide if a particular answer gets shown in multiple choice scenes.  
+3) A variable can be used to decide if a particular answer gets shown in multiple choice scenes, using a variable comparison.  
 
-4) A variable can be used to conditionally display blocks of content in the scene itself
+4) A variable can be used to conditionally display blocks of content in the scene itself, using a variable comparison.
 
-5) The value of a variable can be displayed in the scene itself
+5) The value of a variable can be displayed in the scene itself.  This can be used to have the Detective name a companion, for example.
 
 ## Variable Types
 
