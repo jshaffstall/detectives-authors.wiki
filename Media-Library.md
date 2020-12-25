@@ -1,0 +1,1 @@
+The media library is a collection of images, sounds, and other media that can be used by mysteries.  
