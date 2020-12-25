@@ -6,4 +6,4 @@ A scene might give the Detective a choice at the end, or it might ask them to so
 
 [Scene Types](https://github.com/jshaffstall/detectives-authors/wiki/Scene-Types)  
 [Scene Answers](https://github.com/jshaffstall/detectives-authors/wiki/Scene-Answers)  
-Variables  
+[Variables](https://github.com/jshaffstall/detectives-authors/wiki/Variables)  
