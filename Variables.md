@@ -14,9 +14,9 @@ The initial value can be any legal value for the variable's type.
 
 Variables can be used in the following ways:
 
-1) An answer can have multiple destinations, using variables to choose between them.  For more info, see the [Destinations]() page.
+1) An answer can have multiple destinations, using variables to choose between them.  For more info, see the [Destinations](https://github.com/jshaffstall/detectives-authors/wiki/Destinations) page.
 
-2) A variable can be set as a result of a destination being selected.  For more info, see the [Destinations]() page.
+2) A variable can be set as a result of a destination being selected.  For more info, see the [Destinations](https://github.com/jshaffstall/detectives-authors/wiki/Destinations) page.
 
 3) A variable can be used to decide if a particular answer gets shown in multiple choice scenes, using a variable comparison.  
 
