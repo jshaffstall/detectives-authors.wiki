@@ -16,7 +16,7 @@ The following tags have been added specifically for mysteries.
 
 Every Detective has a title, first name, and possibly a last name.  If you want to use those names in the mystery, use these tags (note there are no ending tags for these):
 
-[name] - inserts the full name of the Detective, e.g. Title First Last
+**[name]** - inserts the full name of the Detective, e.g. Title First Last
 [name=first] - inserts the first name of the Detective
 [name=last] - inserts the last name of the Detective
 [name=title] - inserts the title of the Detective (e.g. Mr, Miss, Detective)
