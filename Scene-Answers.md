@@ -15,3 +15,6 @@ The pieces of text are the things the Detective types in (or chooses from in the
 
 A destination is what allows you to provide feedback to the Detective and transition to other scenes.  A single destination can have optional feedback text that displays to the Detective when they enter that answer, and can have an optional next scene to transition to when they enter that answer.  
 
+## The Default Answer
+
+You can provide a default answer that takes place when the answer the Detective enters matches none of the other answers you provided.  This only makes sense for text scenes.  The default answer has all the same options as a regular answer, except you don't provide any actual pieces of text the Detective must match.
