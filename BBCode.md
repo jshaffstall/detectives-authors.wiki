@@ -27,17 +27,17 @@ Avoid using just the Title and First Name together. "Detective Nancy" doesn't so
 
 Every Detective also has a complete set of pronouns.  If you want to use those in a mystery (e.g. the main character is the Detective), use these tags:
 
-**[they]** - They walked to the store
-**[them]** - The officer pointed at them
-**[their]** - Their arm caught on the tree branch
-**[theirs]** - The officer realized the gun was theirs
-**[themself]** - They think highly of themself
+**[they]** - They walked to the store  
+**[them]** - The officer pointed at them  
+**[their]** - Their arm caught on the tree branch  
+**[theirs]** - The officer realized the gun was theirs  
+**[themself]** - They think highly of themself  
 
 During play those tags will be replaced with the Detective's actual pronouns.
 
 ### Google Web Fonts
 
-**[gfont=font name]Text to display in that font[/font]**
+**[gfont=font name]Text to display in that font[/font]**  
 
 Get the font name from Google Web Fonts. You want the name of the font as shown in the embedded version or the CSS rules. For example, to get the font Indie Flower, you could use the name Indie Flower or the name Indie+Flower.
 
@@ -45,18 +45,18 @@ Get the font name from Google Web Fonts. You want the name of the font as shown 
 
 In the following, anytime a media id is called for, that's what you can copy from the media library.
 
-**[img width="50%" height="50%" alt="Alt Text" title="Tooltip Text"]Media Id[/img]**
+**[img width="50%" height="50%" alt="Alt Text" title="Tooltip Text"]Media Id[/img]**  
 The img tag can be used to include images that you've uploaded to the mystery's media library. All of the attributes are optional, but alt is recommended as it will display if the image cannot be displayed for some reason.
 
 The width and height options are the standard HTML width and height, so 50% means 50% of the window's width. You can also use px to mean exact pixel measurements, so 50px is 50 pixels.
 
-**[bg="CSS options" media="media id" radius="10px"]Text to display in the background[/bg]**
+**[bg="CSS options" media="media id" radius="10px"]Text to display in the background[/bg]**  
 The bg tag can be used to set the background of a section of text. The CSS options may be anything that would appear in the background attribute in a CSS rule. The radius is optional, if present it will round the corners by the amount specified. Putting your entire message between the bg and /bg tags will give your entire message the given background.
 
-**[mp3 autoplay]Media Id[/mp3]**
+**[mp3 autoplay]Media Id[/mp3]**  
 The mp3 tag can be used to play MP3 files from the mystery media library only. The autoplay attribute is optional. The user will always be able to play and pause the audio manually.
 
-**[link media="media id"]text to click on [/link]**
+**[link media="media id"]text to click on [/link]**  
 The link tag can be used to link to media files that should be downloaded rather than viewed directly, such as a worksheet you want the user to print.
 
 ## Displaying Variables
