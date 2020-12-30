@@ -10,4 +10,18 @@ A mystery is our term for an interactive story that consists of multiple scenes 
 
 Anything really.  We want to have a collection of mysteries that appeal to a range of age groups and demographics.  We'll tag mysteries with categories so customers can find the types of mysteries they want.  As long as there's a component of a mystery to be solved (even if that mystery is nothing more than how to get the thief to complete a heist successfully), then you're good.
 
+## Sample Mystery Types
+
+### Choose Your Own Adventures
+
+A choose your own adventure has a branching structure.  Each scene has the Detective making a choice that determines which scene they go to next.  In the traditional choose your own adventure story that's it.  In ours, you can keep track of choices or other values important to the story, e.g. did the Detective pick up the dagger, or how much health they have lost.  
+
+### Linear Puzzle Mystery
+
+In a linear puzzle mystery, the Detective reads a scene, solves the puzzle presented by the scene, and enters the solution.  Entering the correct solution moves them to the next scene.  The entire story unfolds through the scenes and puzzles.  
+
+## Where To Next
+
+[Click here to read about scenes](https://github.com/jshaffstall/detectives-authors/wiki/Scenes), the basic building block of the mysteries.
+
 
