@@ -16,9 +16,15 @@ Anything really.  We want to have a collection of mysteries that appeal to a ran
 
 A choose your own adventure has a branching structure.  Each scene has the Detective making a choice that determines which scene they go to next.  In the traditional choose your own adventure story that's it.  In ours, you can keep track of choices or other values important to the story, e.g. did the Detective pick up the dagger, or how much health they have lost.  
 
+Choose your own adventure mysteries generally have an extreme branching structure, where the events that take place later in the mystery depend heavily on choices made early in the mystery.
+
 ### Linear Puzzle Mystery
 
 In a linear puzzle mystery, the Detective reads a scene, solves the puzzle presented by the scene, and enters the solution.  Entering the correct solution moves them to the next scene.  The entire story unfolds through the scenes and puzzles.  
+
+### Limited Choice Mystery
+
+In a limited choice mystery, the Detective might direct the events of a chapter, but regardless of how they get through that chapter they start the next chapter in the same place.  Previous choices might influence the choices they have in later chapters, but again each chapter ends in roughly the same spot.  
 
 ## Where To Next
 
