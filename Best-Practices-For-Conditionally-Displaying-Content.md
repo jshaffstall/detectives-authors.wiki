@@ -51,9 +51,15 @@ That way the blank lines inside the ifvar blocks will be suppressed when the ifv
 You can also nest ifvar blocks.  Let's say the goblin is happy if you did not take the goblet, and angry if you did.
 
 ```
-[ifvar name="KilledGoblin" value="False"][ifvar name="TookGoblet" value="False"]
+[ifvar name="KilledGoblin" value="False"]
 
-The goblin gibbers in its corner, happy enough but looking suspiciously at you if you get near the goblet.[/ifvar][ifvar name="TookGoblet"]The goblin gibbers in its corner, clearly still angry that you took the goblet.[/ifvar][/ifvar]
+[ifvar name="TookGoblet" value="False"]
+
+The goblin gibbers in its corner, happy enough but looking suspiciously at you if you get near the goblet.[/ifvar]
+
+[ifvar name="TookGoblet"]The goblin gibbers in its corner, clearly still angry that you took the goblet.[/ifvar]
+
+[/ifvar]
 ```
 
-You can get some fairly sophisticated behavior out of this.  Just keep track of closing each ifvar block in the appropriate spot.  It might help to initially put them all on separate lines, and collapse them once you're sure the logic is working.
+You can get some fairly sophisticated behavior out of this.  Just keep track of closing each ifvar block in the appropriate spot.  It might help to initially put them all on separate lines, as above, and collapse them once you're sure the logic is working.
