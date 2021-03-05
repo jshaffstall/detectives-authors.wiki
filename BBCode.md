@@ -35,6 +35,19 @@ Every Detective also has a complete set of pronouns.  If you want to use those i
 
 During play those tags will be replaced with the Detective's actual pronouns.
 
+Add the c parameter to the tag to capitalize the first letter of the pronoun, e.g. **[they c]**.
+
+To handle the situation where singular/plural might be confusing (e.g. he walks but they walk) you can include the singular and plural versions of the verbs following the pronoun, e.g.:
+
+When **[they walks walk]** to the store - When they walk to the store
+When **[they walks walk]** to the store - When he walks to the store
+
+The first word (the singular version) will be used if the Detective pronoun is anything but they. The second word (the plural version) will be used if the Detective pronoun is they. This feature only works for **[they]**.
+
+If you are also capitalizing the pronoun, include the verbs after the c flag:
+
+**[they c walks walk]** to the store - They walk to the store
+
 ### Google Web Fonts
 
 **[gfont=font name]Text to display in that font[/font]**  
