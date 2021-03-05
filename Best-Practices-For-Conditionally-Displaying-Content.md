@@ -46,7 +46,7 @@ A door on the far wall leads out.
 
 That way the blank lines inside the ifvar blocks will be suppressed when the ifvar block is not displayed.  
 
-## Nesting Conditional Display
+## Nesting Conditional Displays
 
 You can also nest ifvar blocks.  Let's say the goblin is happy if you did not take the goblet, and angry if you did.
 
