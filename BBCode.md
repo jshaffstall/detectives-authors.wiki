@@ -61,7 +61,9 @@ In the following, anytime a media id is called for, that's what you can copy fro
 **[img width="50%" height="50%" alt="Alt Text" title="Tooltip Text"]Media Id[/img]**  
 The img tag can be used to include images that you've uploaded to the mystery's media library. All of the attributes are optional, but alt is recommended as it will display if the image cannot be displayed for some reason.
 
-The width and height options are the standard HTML width and height, so 50% means 50% of the window's width. You can also use px to mean exact pixel measurements, so 50px is 50 pixels.
+The width and height options are the standard HTML width and height, so 50% means 50% of the window's width. You can also use px to mean exact pixel measurements, so 50px is 50 pixels.  If you do not specify a value for width or height, the image's original dimensions are used.
+
+Note that for best mobile display, width should always be set to 100% or less.  
 
 **[bg="CSS options" media="media id" radius="10px"]Text to display in the background[/bg]**  
 The bg tag can be used to set the background of a section of text. The CSS options may be anything that would appear in the background attribute in a CSS rule. The radius is optional, if present it will round the corners by the amount specified. Putting your entire message between the bg and /bg tags will give your entire message the given background.
