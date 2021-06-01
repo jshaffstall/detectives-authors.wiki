@@ -30,4 +30,6 @@ In a limited choice mystery, the Detective might direct the events of a chapter,
 
 [Click here to read about scenes](https://github.com/jshaffstall/detectives-authors/wiki/Scenes), the basic building block of the mysteries.
 
+[Click here to read about how to test mysteries.](https://github.com/jshaffstall/detectives-authors/wiki/Testing-Mysteries)
+
 
