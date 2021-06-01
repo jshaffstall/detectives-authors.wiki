@@ -1,0 +1,3 @@
+You can test a mystery by generating a test link.  Test links allow you to play through the mystery in the same way that someone purchasing the mystery would play it.
+
+When you are playing through a test link, changes to the mystery will be reflected in the test link version automatically.  The only changes that are not automatically reflected are additions of variables.  To get those changes, the test link mystery must be restarted.
