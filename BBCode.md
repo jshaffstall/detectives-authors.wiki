@@ -52,10 +52,10 @@ Get the font name from Google Web Fonts. You want the name of the font as shown 
 
 You can use the basic table tags to lay things out in a grid format. Here's a sample:
 
-**[table width="50%"]** - starts the table, width is optional but often needed to make it look good especially on small devices
-**[tr][th]Heading 1[/th][th]Heading 2[/th][/tr]** - a table header row
-**[tr][td]Some value[/td][td]Value[/td][/tr]** - a table row that isn't a header row
-**[/table]** - ends the table
+**[table width="50%"]** - starts the table, width is optional but often needed to make it look good especially on small devices  
+**[tr][th]Heading 1[/th][th]Heading 2[/th][/tr]** - a table header row  
+**[tr][td]Some value[/td][td]Value[/td][/tr]** - a table row that isn't a header row  
+**[/table]** - ends the table  
 
 ## The following tags have been added specifically for mysteries.
 
