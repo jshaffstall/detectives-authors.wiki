@@ -8,19 +8,16 @@ Most BBCode tags are similar to HTML tags, where there's a start tag and an end 
 
 ### Text Formatting Tags
 
-**[b]This is bold text[/b]**
-**[i]This is italicized text[/i]**
-**[u]This is underlined text[/u]**
-**[s]This is strikethrough text[/s]**
+**[b]This is bold text[/b]** - standard bold
+**[i]This is italicized text[/i]** - standard italics
+**[u]This is underlined text[/u]** - standard underline
+**[s]This is strikethrough text[/s]** - strikethrough
 **[color=green]This is green text[/color]** - any HTML color name should work
 **[color=#00FF00]This is pure green[/color]** - RGB hex codes if none of the color names are quite right
-**This is a [sup]superscript[/sup]**
-**This is a [sub]subscript[/sub]**
+**This is a [sup]superscript[/sup]** - superscripts
+**This is a [sub]subscript[/sub]** - subscripts
 
 **[font=courier]This is in courier font[/font]** - Use any standard font supported by web browsers
-
-**[large]This is larger text[/large]** 
-**[small]This is smaller text[/small]**
 
 ### Quotes or No Quotes?
 
@@ -37,6 +34,9 @@ Do not use single quotes!
 Justified text always shows on its own line, even if  you have it embedded inside of other content.
 
 ### Font Size
+
+**[large]This is larger text[/large]** - text is larger than the default
+**[small]This is smaller text[/small]** - text is smaller than the default
 
 If you want text to be a particular size, surround it with the size tag (the number is the pixel size for the font):
 
