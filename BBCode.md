@@ -1,16 +1,63 @@
 The content of the scene is written in a markup language called BBCode.  Not all BBCode tags are supported, so consider this documentation the entire set of supported tags.  If you know BBCode and have a tag you think would be helpful, talk to Jay about adding support for it.
 
-BBCode is also supported in destination feedback and in the actual answer text for multiple choice scenes.
+BBCode is also supported in destination feedback and in hints.  A limited subset is supported in the mystery welcome message (anything that doesn't require mystery variables or media objects).
 
 ## BBCode Syntax
 
 Most BBCode tags are similar to HTML tags, where there's a start tag and an end tag.  For example, to make text bold, use the b tag: [b]This would be bold text[/b]
 
-## Supported BBCode Tags
+### Text Formatting Tags
 
-See the [Python BBCode library tags list](https://bbcode.readthedocs.io/en/latest/tags.html) for the basic tags.
+**[b]This is bold text[/b]**
+**[i]This is italicized text[/i]**
+**[u]This is underlined text[/u]**
+**[s]This is strikethrough text[/s]**
+**[color=green]This is green text[/color]** - any HTML color name should work
+**[color=#00FF00]This is pure green[/color]** - RGB hex codes if none of the color names are quite right
+**This is a [sup]superscript[/sup]**
+**This is a [sub]subscript[/sub]**
 
-The following tags have been added specifically for mysteries.
+**[font=courier]This is in courier font[/font]** - Use any standard font supported by web browsers
+
+**[large]This is larger text[/large]** 
+**[small]This is smaller text[/small]**
+
+### Quotes or No Quotes?
+
+When passing arguments to tags, you need double quotes around an argument only if the argument has an embedded space in it.  You can use quotes anytime, but can safely leave them off if there are no embedded spaces.
+
+Do not use single quotes!
+
+### Text Justification
+
+**[center]This is centered text[/center]**
+**[right]This is right justified text[/right]**
+**[quote]This text is indented with a marker on the side[/quote]**
+
+Justified text always shows on its own line, even if  you have it embedded inside of other content.
+
+### Font Size
+
+If you want text to be a particular size, surround it with the size tag (the number is the pixel size for the font):
+
+**[size=32]Text to display in that size[/size]**
+
+### Google Web Fonts
+
+**[gfont=font name]Text to display in that font[/font]**  
+
+Get the font name from Google Web Fonts. You want the name of the font as shown in the embedded version or the CSS rules. For example, to get the font Indie Flower, you could use the name Indie Flower or the name Indie+Flower.
+
+### Tables
+
+You can use the basic table tags to lay things out in a grid format. Here's a sample:
+
+**[table width="50%"]** - starts the table, width is optional but often needed to make it look good especially on small devices
+**[tr][th]Heading 1[/th][th]Heading 2[/th][/tr]** - a table header row
+**[tr][td]Some value[/td][td]Value[/td][/tr]** - a table row that isn't a header row
+**[/table]** - ends the table
+
+## The following tags have been added specifically for mysteries.
 
 ### Detective Names
 
@@ -48,12 +95,6 @@ If you are also capitalizing the pronoun, include the verbs after the c flag:
 
 **[they c walks walk]** to the store - They walk to the store
 
-### Google Web Fonts
-
-**[gfont=font name]Text to display in that font[/font]**  
-
-Get the font name from Google Web Fonts. You want the name of the font as shown in the embedded version or the CSS rules. For example, to get the font Indie Flower, you could use the name Indie Flower or the name Indie+Flower.
-
 ### Media Library Items
 
 In the following, anytime a media id is called for, that's what you can copy from the media library.
@@ -79,7 +120,9 @@ The link tag can be used to link to media files that should be downloaded rather
 You can display a variable by using the var tag. Whatever is contained in that variable will be displayed in that spot. If what you are displaying is a Time variable, you can add the optional ampm attribute to display the time in AM/PM format instead of 24 hour format.
 
 **[var name="Pet Name"]**  
-**[var name="TimeOfDay" ampm]**  
+**[var name=TimeOfDay ampm]**  
+
+If the variable in question is a String, any BBCode in it will be processed before it is displayed.
 
 ### Conditional Display
 
@@ -94,16 +137,5 @@ The value attribute defaults to "True", so you can leave it out when trying to d
 
 The operation (the op attribute) defaults to eq.
 
-### Tables
+You can safely nest multiple ifvar blocks inside each other.
 
-You can use the basic table tags to lay things out in a grid format. Here's a sample:
-
-**[table width="50%"]** - starts the table, width is optional but usually needed to make it look good
-**[tr][th]Heading 1[/th][th]Heading 2[/th][/tr]** - a table header row
-**[tr][td]Some value[/td][td]Value[/td][/tr]** - a table row that isn't a header row
-**[/table]** - ends the table
-
-Note that extra line breaks tend to sneak in with tables, so you may have to run the ones that don't display anything on the same line, e.g.:
-
-[table width="50%"][tr][th]Heading 1[/th][th]Heading 2[/th][/tr] - a table header row
-[tr][td]Some value[/td][td]Value[/td][/tr][/table]
