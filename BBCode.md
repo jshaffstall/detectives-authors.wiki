@@ -35,9 +35,6 @@ Justified text always shows on its own line, even if  you have it embedded insid
 
 ### Font Size
 
-**[large]This is larger text[/large]** - text is larger than the default  
-**[small]This is smaller text[/small]** - text is smaller than the default  
-
 If you want text to be a particular size, surround it with the size tag (the number is the pixel size for the font):
 
 **[size=32]Text to display in that size[/size]**  
@@ -52,14 +49,14 @@ Get the font name from Google Web Fonts. You want the name of the font as shown 
 
 You can use the basic table tags to lay things out in a grid format. Here's a sample:
 
-**[table width="50%"]** - starts the table, width is optional but often needed to make it look good especially on small devices  
+**[table style="width: 50%"]** - starts the table, style can be any CSS styles that would apply to a table  
 **[tr][th]Heading 1[/th][th]Heading 2[/th][/tr]** - a table header row  
 **[tr][td]Some value[/td][td]Value[/td][/tr]** - a table row that isn't a header row  
 **[/table]** - ends the table  
 
-## The following tags have been added specifically for mysteries.
+Note that the style attribute can be used on any of the table related tags.  The colspan attribute can also be used on td and th tags.
 
-### Detective Names
+### Detective Specific BBCode Tags
 
 Every Detective has a title, first name, and possibly a last name.  If you want to use those names in the mystery, use these tags (note there are no ending tags for these):
 
@@ -72,15 +69,15 @@ Avoid using just the Title and First Name together. "Detective Nancy" doesn't so
 
 ### Detective Pronouns
 
-Every Detective also has a complete set of pronouns.  If you want to use those in a mystery (e.g. the main character is the Detective), use these tags:
+Detectives will have pronouns associated with them.  You can use those pronouns in stories in whatever way you want.  One interesting option is when you write a story with a main character who is not the Detective, but whose pronouns match the Detective (so the Detective can more easily identify with the character).  
+
+To use Detective pronouns, use these BBCode tags.  The Detective's custom pronoun will be used instead. 
 
 **[they]** - They walked to the store  
 **[them]** - The officer pointed at them  
 **[their]** - Their arm caught on the tree branch  
 **[theirs]** - The officer realized the gun was theirs  
 **[themself]** - They think highly of themself  
-
-During play those tags will be replaced with the Detective's actual pronouns.
 
 Add the c parameter to the tag to capitalize the first letter of the pronoun, e.g. **[they c]**.
 
@@ -115,7 +112,7 @@ The mp3 tag can be used to play MP3 files from the mystery media library only. T
 **[link media="media id"]text to click on [/link]**  
 The link tag can be used to link to media files that should be downloaded rather than viewed directly, such as a worksheet you want the user to print.
 
-## Displaying Variables
+## Mystery Variables
 
 You can display a variable by using the var tag. Whatever is contained in that variable will be displayed in that spot. If what you are displaying is a Time variable, you can add the optional ampm attribute to display the time in AM/PM format instead of 24 hour format.
 
@@ -124,7 +121,7 @@ You can display a variable by using the var tag. Whatever is contained in that v
 
 If the variable in question is a String, any BBCode in it will be processed before it is displayed.
 
-### Conditional Display
+### Conditionally Displaying Content
 
 You can conditionally display a block of BBCode by surrounding it with ifvar tags. 
 
