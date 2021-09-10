@@ -63,3 +63,9 @@ The goblin gibbers in its corner, happy enough but looking suspiciously at you i
 ```
 
 You can get some fairly sophisticated behavior out of this.  Just keep track of closing each ifvar block in the appropriate spot.  It might help to initially put them all on separate lines, as above, and collapse them once you're sure the logic is working.
+
+## Using Numbers instead of Flags
+
+Flags make sense when you have an either/or situation, but sometimes you can end up with multiple Flags trying to control a particular sequence of events.  For example, say that an option should not appear until the Detective has talked to a particular person.  You might have a flag for that.  But then we want the option to disappear once the Detective has done something else.  We can only make answer visibility conditional on a single variable, so instead of using flags we could use a number.
+
+The number could be set to 0 at first.  When the Detective talks to the person, we add 1 to the variable.  The extra option becomes visible when the variable is 1.  When the Detective takes the action that should make the extra option disappear, we add 1 to the variable again.  Arbitrarily long sequences can be strung together with a single number variable, as long as each option only shows once the previous option is gone.
