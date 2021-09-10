@@ -17,4 +17,4 @@ Scenes could represent a particular point in a narrative.  This would be more li
 [Media Library](https://github.com/jshaffstall/detectives-authors/wiki/Media-Library)  
 [BBCode](https://github.com/jshaffstall/detectives-authors/wiki/BBCode)  
 [Variables](https://github.com/jshaffstall/detectives-authors/wiki/Variables)  
-[Best Practices For Conditionally Displaying Content](https://github.com/jshaffstall/detectives-authors/wiki/Best-Practices-For-Conditionally-Displaying-Content)
+[Best Practices For Variables](https://github.com/jshaffstall/detectives-authors/wiki/Best-Practices-For-Conditionally-Displaying-Content)
