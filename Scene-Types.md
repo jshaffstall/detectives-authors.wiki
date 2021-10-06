@@ -11,3 +11,9 @@ A multiple choice scene displays all the possible answers for the scene as a ser
 ## Final Scenes
 
 A final scene is the end of the story.  A story can have many final scenes, with different choices leading to each.  At a final scene the Detective gets the option to restart the mystery from the beginning.
+
+## Combination Dial Scenes
+
+This provides the Detective with a combination dial lock into which they must enter the right combination.  You provide answers as normal.  Some of those answers are encoded combinations, and others are not.  The ones that are not combinations will be displayed in a multiple choice format.
+
+Combinations are encoded into answers using something like **CD:L20R10L35**.  The CD: prefix tells the platform this particular answer is a legal combination.  You can have as many legal combinations in the same scene as you like.  
