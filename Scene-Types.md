@@ -18,4 +18,4 @@ This provides the Detective with a combination dial lock into which they must en
 
 Combinations are encoded into answers using something like **CD:L20R10L35**.  The CD: prefix tells the platform this particular answer is a legal combination.  You can have as many legal combinations in the same scene as you like.  
 
-Note that if you do not have any CD: prefixed answers visible (they are hidden by variable conditions) then the lock dial mechanism will not show.  Only the multiple choice answers will show.  This allows you to hide the lock dial mechanism after it has been opened.
+Note that if you do not have any **CD:** prefixed answers visible (they are hidden by variable conditions) then the lock dial mechanism will not show.  Only the multiple choice answers will show.  This allows you to hide the lock dial mechanism after it has been opened.
