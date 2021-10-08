@@ -17,3 +17,5 @@ A final scene is the end of the story.  A story can have many final scenes, with
 This provides the Detective with a combination dial lock into which they must enter the right combination.  You provide answers as normal.  Some of those answers are encoded combinations, and others are not.  The ones that are not combinations will be displayed in a multiple choice format.
 
 Combinations are encoded into answers using something like **CD:L20R10L35**.  The CD: prefix tells the platform this particular answer is a legal combination.  You can have as many legal combinations in the same scene as you like.  
+
+Note that if you do not have any CD: prefixed answers visible (they are hidden by variable conditions) then the lock dial mechanism will not show.  Only the multiple choice answers will show.  This allows you to hide the lock dial mechanism after it has been opened.
