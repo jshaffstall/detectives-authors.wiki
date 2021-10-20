@@ -30,4 +30,6 @@ If the Detective is seen by a guard, the answer generated will be **Seen**.
 
 If the Detective runs into a guard without being seen, the answer generated will be **Oops**.  
 
-You should not prevent the Detective from making progress if they fail a sneaking mini-game.  They should get some advantage if they succeed at sneaking.  For example, if they have a limited pool of Luck points, failing might use a Luck point but still get them past the scene.  They would only fail totally if they had no Luck points left.  Successfully sneaking prevents them from spending the point of Luck.  Or maybe they have Health, and getting caught loses some Health as they fight through the guards.  Or, getting caught has them running off down a less beneficial path.
+You must add to your scene an answer for every exit id and for Seen and Oops.  
+
+You should generally not prevent the Detective from making progress if they fail a sneaking mini-game.  They should get some advantage if they succeed at sneaking.  For example, if they have a limited pool of Luck points, failing might use a Luck point but still get them past the scene.  They would only fail totally if they had no Luck points left.  Successfully sneaking prevents them from spending the point of Luck.  Or maybe they have Health, and getting caught loses some Health as they fight through the guards.  Or, getting caught has them running off down a less beneficial path.
