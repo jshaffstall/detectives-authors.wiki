@@ -48,5 +48,6 @@ Each piece can have a Flag variable associated with it. The piece will be availa
 
 You can set a String variable to maintain the board state.  That way, if the Detective rearranges some pieces and takes a break, the board will still be in the same state they left it.  If you do not specify a String variable for the board state, the board will reset to its starting configuration each time the Detective loads the scene.
 
+When the Detective completes the puzzle, the **PZ:Done** answer is generated.  You must add handling for that answer to the scene.  Additional answers beyond that one will be displayed as multiple choice answers below the puzzle.
 
 
