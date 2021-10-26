@@ -35,3 +35,18 @@ You must add to your scene an answer for every exit id and for Seen and Oops.
 You should generally not prevent the Detective from making progress if they fail a sneaking mini-game.  They should get some advantage if they succeed at sneaking.  For example, if they have a limited pool of Luck points, failing might use a Luck point but still get them past the scene.  They would only fail totally if they had no Luck points left.  Successfully sneaking prevents them from spending the point of Luck.  Or maybe they have Health, and getting caught loses some Health as they fight through the guards.  Or, getting caught has them running off down a less beneficial path.
 
 Note that when drawing the terrain for the sneaking mini-game, walkable terrain should go into the background layer.  Obstacles go into the foreground layer.  The one exception to that is if you are putting a tile into the foreground layer that represents a height extension of an obstacle (e.g. the top of a statue).  That should go into the foreground, but not be marked as an obstacle.  The player will then be able to pass behind that foreground tile.
+
+## Puzzle Piece Scenes
+
+The puzzle piece scenes give the Detectives a graphical view of pieces of something...a map, a painting, etc.  They have to move and rotate the pieces to get them into the right places to reveal the overall image.  
+
+The frame of the image should provide the right amount of space inside for the pieces to be assembled, and typically gives some clues for how to orient the outer pieces.
+
+The individual pieces must be PNGs with a transparent background, unless the pieces are exactly rectangular. You can specify a snap-in margin for how far away from the final location pieces can be and snap into place.  You drag and drop pieces on the board to say where they will start at, and what their completed positions/rotations should be.  The scene is considered solved if all pieces end up in their completed positions and rotations.
+
+Each piece can have a Flag variable associated with it. The piece will be available in the scene when that Flag variable is True.  If there is no Flag variable associated with a piece, that piece is always available.
+
+You can set a String variable to maintain the board state.  That way, if the Detective rearranges some pieces and takes a break, the board will still be in the same state they left it.  If you do not specify a String variable for the board state, the board will reset to its starting configuration each time the Detective loads the scene.
+
+
+
