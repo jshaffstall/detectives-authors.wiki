@@ -12,7 +12,7 @@ Do not use this for letters or notes.  You can get the same effect by using an i
 
 Most of these you will need to edit the resulting image to clip out the parts you don't want.
 
-https://newspaper.jaguarpaw.co.uk/
+https://newspaper.jaguarpaw.co.uk/  
 https://www.fodey.com/generators/newspaper/snippet.asp
 
 
