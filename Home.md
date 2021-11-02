@@ -32,4 +32,6 @@ In a limited choice mystery, the Detective might direct the events of a chapter,
 
 [Click here to read about how to test mysteries.](https://github.com/jshaffstall/detectives-authors/wiki/Testing-Mysteries)
 
+[Click here for some online resources for handouts, graphics, etc.](https://github.com/jshaffstall/detectives-authors/wiki/Online-Resources)
+
 
