@@ -2,7 +2,9 @@ When you are not using variables, destinations are simple.  They either provide 
 
 ## Conditional Destinations
 
-A given answer in a scene can use variable comparisons to choose which of many destinations gets used for that answer.  Destinations are evaluated in the order in which they're declared.  For example, in a scene where the Detective is choosing to go to the lunch room at a local high school, a time variable could be keeping track of the time of day.  If the time of day is around lunch, a destination could be used which takes the Detective to the busy lunch room scene.  Otherwise a destination could take them to the deserted lunch room scene.
+A given answer in a scene can use variable comparisons to choose which of many destinations gets used for that answer.  Destinations are evaluated in the order in which they're listed.  For example, in a scene where the Detective is choosing to go to the lunch room at a local high school, a time variable could be keeping track of the time of day.  If the time of day is noon, a destination could be used which takes the Detective to the busy lunch room scene.  Otherwise a destination could take them to the deserted lunch room scene.
+
+Only one destination will ever be selected, the first one whose variable comparison evaluates to True.
 
 ## Setting Variables
 
