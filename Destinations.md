@@ -17,3 +17,4 @@ When setting a variable, there are several options.
 * Toggle the value of a flag variable.  If the variable was False, it becomes True, and vice versa.
 * Add or subtract a value from a number or time variable.  In the case of number variables, the value you add or subtract could be the answer the Detective typed in as the answer.
 
+Note that variables are changed when a destination is chosen, before the feedback for the destination is displayed to the user.  So any variables you change are at their new values when the feedback is displayed.
