@@ -1,4 +1,4 @@
-While we try to reuse graphics as much as possible, now and then you need something specific for your game.  A newspaper article, a telegram, etc.  Here are some of the resources we've found for generating these images.
+While we try to reuse graphics as much as possible, now and then you need something specific for your game.  A newspaper article, a telegram, etc.  Here are some of the resources we've found for generating these images.  If you have a resource you use not in this list, let us know and we'll add it.
 
 Note that all the images you use in stories should be resized to be about the final size you want.  Do not upload large images to the media library!
 
@@ -14,6 +14,10 @@ Most of these you will need to edit the resulting image to clip out the parts yo
 
 https://newspaper.jaguarpaw.co.uk/  
 https://www.fodey.com/generators/newspaper/snippet.asp
+
+## City Maps
+
+For medieval looking city maps, http://fantasycities.watabou.ru/ is a nice generator.  You have only minimal control over what gets generated, so you may have to generate random maps until you get something that looks close to how you want.
 
 ## Public Domain Graphcs
 
