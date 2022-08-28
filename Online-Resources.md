@@ -41,5 +41,7 @@ For the sneaking minigame, you need 32x32 tiles.  Foreground tiles that do not t
 
 [OpenGameArt.org](https://opengameart.org/art-search-advanced?keys=&field_art_type_tid%5B%5D=9&sort_by=count&sort_order=DESC) has a nice selection of tiles, but pay attention to both the size and the licensing terms.  Most sets here will require attribution.  You can take a larger tile (e.g. 48x48) and resize it down to 32x32, but you cannot take a smaller tile (e.g. 16x16) and resize it up to 32x32 without losing quality.
 
+## Free Background Sounds
 
+[Ambient-Mixer.com](https://www.ambient-mixer.com/) has a selection of background sounds that loop well, along with allowing you to mix your own.  These can be used in stories with proper credit given, see https://www.ambient-mixer.com/faq#commercial for details.  We'd put the credit links on the store page for the story.
 
