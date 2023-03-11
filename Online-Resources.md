@@ -27,8 +27,9 @@ Any graphics used in stories must be ones that allow commercial use.  This gener
 * The graphic was created for the story
 * The graphic's license allows for commercial use with attribution (we put a link on the store page for the story)
 
-Here are some sites that have public domain graphics:
+Here are some sites that have suitable graphics:
 
+https://pixabay.com/vectors/
 https://publicdomainvectors.org/  
 https://www.pdclipart.org/  
 https://openclipart.org/
